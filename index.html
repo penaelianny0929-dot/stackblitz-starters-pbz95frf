@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>ABC Fitness Studios - Home</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #FCFCFC;
+      color: #17253F;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #17253F;
+      padding: 15px;
+      text-align: center;
+    }
+    .navbar a {
+      color: #FCFCFC;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      color: #DEF479;
+    }
+
+    /* Hero */
+    .hero {
+      background-color: #91B9D2;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      color: #17253F;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2em;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #2343BD;
+      color: #FCFCFC;
+      padding: 12px 25px;
+      margin: 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background-color: #17253F;
+    }
+
+    /* Sections */
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .section-dark {
+      background-color: #17253F;
+      color: #FCFCFC;
+    }
+    .section-light {
+      background-color: #91B9D2;
+      color: #17253F;
+    }
+
+    /* Cards & Grid */
+    .grid {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .card {
+      background: #FCFCFC;
+      padding: 20px;
+      border-radius: 8px;
+      width: 220px;
+      text-align: center;
+      font-weight: bold;
+      border: 2px solid #2343BD;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    footer {
+      background: #17253F;
+      color: #FCFCFC;
+      text-align: center;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #DEF479;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover {
+      color: #91B9D2;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contactus.html">Contact Us</a>
+      <a href="successstories.html">Success Stories</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>"Stronger Today, Stronger Tomorrow"</h1>
+    <p>Welcome to ABC Fitness Studios – Where Results Happen.</p>
+    <div>
+      <a href="contactus.html" class="btn">Join Now</a>
+      <a href="#services" class="btn">View Services</a>
+    </div>
+  </section>
+
+  <!-- Hours -->
+  <section class="section section-dark">
+    <h2>Hours of Operation</h2>
+    <ul style="list-style:none; padding:0; font-size:1.1em;">
+      <li>Monday - Friday: 6:00 AM – 8:00 PM</li>
+      <li>Saturday: 8:00 AM – 6:00 PM</li>
+      <li>Sunday: Closed</li>
+    </ul>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section section-light">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Personal Training</h3>
+        <p>One-on-one coaching designed to maximize your results.</p>
+      </div>
+      <div class="card">
+        <h3>Group Classes</h3>
+        <p>From HIIT to yoga, we have classes for every fitness level.</p>
+      </div>
+      <div class="card">
+        <h3>Nutrition Guidance</h3>
+        <p>Fuel your workouts with expert nutrition advice and plans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section id="join" class="section" style="background-color:#DEF479;">
+    <h2 style="color:#17253F;">Start Your Fitness Journey Today!</h2>
+    <a href="#contact" class="btn">Sign Up Now</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us: 
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">Twitter</a>
+    </p>
+    <p>© 2025 ABC Fitness Studios</p>
+  </footer>
+
+</body>
+</html>
